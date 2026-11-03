@@ -565,6 +565,7 @@
     submit.textContent = 'Joining...';
     note.style.display = 'block';
     note.textContent = 'Thanks. Opening the download page...';
+    if (typeof gtag === 'function') gtag('event', 'sign_up', { method: 'beta_form' });
     frame.addEventListener('load', goToDownload, { once: true });
     setTimeout(goToDownload, 6000);
   });

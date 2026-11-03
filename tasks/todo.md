@@ -9,7 +9,7 @@
 - [x] Add a direct GitHub Releases link below the beta signup form.
 - [x] Test one real signup in production after setting the store slug. (2026-10-03: FAILED — Lemon Squeezy returns 403 "This store has not been activated.")
 - [x] Post the signup into a hidden frame and always continue to GitHub Releases, so a failed signup never blocks the download.
-- [ ] Activate the Lemon Squeezy store (owner action in the Lemon Squeezy dashboard), then re-test one real signup and confirm it appears under Subscribers.
+- [x] Activate the Lemon Squeezy store, then re-test one real signup. (2026-11-03: store approved; test signup appeared under Subscribers; fix deployed in 4b061bb.)
 
 ## Review
 
