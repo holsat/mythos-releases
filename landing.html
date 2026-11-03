@@ -440,11 +440,12 @@
     <p style="font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#A89878;margin:0 0 16px">The Terms</p>
     <h2 style="font-family:var(--font-display);font-size:36px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:#D4AF37;margin:0 0 20px">Enter the workshop early.</h2>
     <p style="font-family:var(--font-serif);font-size:19px;line-height:1.55;color:rgba(232,217,168,.8);max-width:600px;margin:0 auto 32px;text-wrap:pretty">Sign up for the Mythos beta and we will take you straight to the download page. You will also receive release news, product updates, and occasional workshop dispatches.</p>
-    <form id="subscribe-form" action="https://mythoswriter.lemonsqueezy.com/email-subscribe/external" method="post" style="display:flex;gap:10px;max-width:560px;margin:0 auto 12px">
+    <form id="subscribe-form" action="https://mythoswriter.lemonsqueezy.com/email-subscribe/external" method="post" target="subscribe-frame" style="display:flex;gap:10px;max-width:560px;margin:0 auto 12px">
       <label for="subscribe-email" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">Email address</label>
       <input id="subscribe-email" name="email" type="email" autocomplete="email" placeholder="scribe@example.com" required aria-describedby="subscribe-note" style="flex:1;background:#141414;border:1px solid rgba(212,175,55,.25);border-radius:6px;padding:13px 16px;color:#E8D9A8;font-family:var(--font-sans);font-size:15px;outline:none">
       <button id="subscribe-submit" type="submit" style="background:#D4AF37;color:#0D0D0D;border:none;border-radius:6px;padding:13px 24px;font-family:var(--font-sans);font-size:14px;font-weight:600;cursor:pointer;transition:background 200ms" onmouseover="this.style.background='#E8C547'" onmouseout="this.style.background='#D4AF37'">Join the beta</button>
     </form>
+    <iframe name="subscribe-frame" id="subscribe-frame" title="Beta signup" tabindex="-1" aria-hidden="true" style="display:none"></iframe>
     <p id="subscribe-note" role="status" aria-live="polite" style="font-family:var(--font-serif);font-style:italic;font-size:16px;color:#D4AF37;border:1px solid rgba(212,175,55,.3);border-radius:8px;padding:16px;display:none;max-width:560px;margin:0 auto 12px"></p>
     <p style="font-size:13px;margin:0 auto 48px"><a href="https://github.com/holsat/mythos-releases/releases" target="_blank" rel="noopener" style="color:#D4AF37;border-bottom:1px solid rgba(212,175,55,.4)">Already signed up or having trouble? Download the beta from GitHub Releases →</a></p>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px;text-align:left">
@@ -543,17 +544,29 @@
   else typedEl.textContent = full;
 
   // Native form submission avoids the cross-origin response-header restriction.
+  // It posts into a hidden frame so the visitor always continues to the download,
+  // whatever Lemon Squeezy returns. The page cannot read that response.
+  var RELEASES_URL = 'https://github.com/holsat/mythos-releases/releases';
   var form = document.getElementById('subscribe-form');
+  var frame = document.getElementById('subscribe-frame');
   var note = document.getElementById('subscribe-note');
   var email = document.getElementById('subscribe-email');
   var submit = document.getElementById('subscribe-submit');
+  var leaving = false;
+  function goToDownload(){
+    if (leaving) return;
+    leaving = true;
+    window.location.assign(RELEASES_URL);
+  }
   form.addEventListener('submit', function(){
     email.value = email.value.trim();
     email.style.borderColor = 'rgba(212,175,55,.25)';
     submit.disabled = true;
     submit.textContent = 'Joining...';
     note.style.display = 'block';
-    note.textContent = 'Adding you to the dispatch list...';
+    note.textContent = 'Thanks. Opening the download page...';
+    frame.addEventListener('load', goToDownload, { once: true });
+    setTimeout(goToDownload, 6000);
   });
 })();
 </script>
