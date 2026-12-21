@@ -1,0 +1,67 @@
+{
+  "catalogVersion": 1,
+  "sequence": 1,
+  "signedAt": "2026-12-21T02:45:16Z",
+  "plugins": [
+    {
+      "id": "language-es",
+      "kind": "language",
+      "languageCode": "es",
+      "name": "Español",
+      "summary": "Español translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r1/language-es-r1.zip",
+              "size": 300584,
+              "installedSize": 1212578,
+              "fileCount": 36,
+              "sha256": "575c30a44d31a580a6cafc36c4f21e93639e52a3e8c8ea86e7c4d7ee7cfceef2"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "language-fr",
+      "kind": "language",
+      "languageCode": "fr",
+      "name": "Français",
+      "summary": "Français translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r1/language-fr-r1.zip",
+              "size": 307977,
+              "installedSize": 1250685,
+              "fileCount": 36,
+              "sha256": "106e0d7577a686cde9853bba069023d90a46fa86850d505fe566394687002be7"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
