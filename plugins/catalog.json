@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
-  "sequence": 2,
-  "signedAt": "2026-12-21T03:26:36Z",
+  "sequence": 3,
+  "signedAt": "2026-12-23T19:07:33Z",
   "plugins": [
     {
       "id": "language-es",
@@ -88,6 +88,789 @@
               "installedSize": 1212817,
               "fileCount": 36,
               "sha256": "6144a807d05732c5f90adb8d99414638220b7b3863bca5750a3922f5e6fe23f7"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-middle-ages",
+      "kind": "map-pack",
+      "name": "Medieval Europe",
+      "summary": "17 detailed 3D models. Jettied town houses, thatched cottages, a church, an inn, a manor and a great stone castle, with the bakery, smithy, barn and market stalls between them.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-middle-ages-r1/map-pack-middle-ages-r1.zip",
+              "size": 9368348,
+              "installedSize": 10100961,
+              "fileCount": 37,
+              "sha256": "ff6118ccdbb72c4099ea86880801e3a16a8f7c776b3cb36d2649dd383b68d806"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-norse",
+      "kind": "map-pack",
+      "name": "Norse",
+      "summary": "9 detailed 3D models. Longhouses and turf houses, a mead hall, a dragon-headed stave church, raised storehouses, runestones, and a longship with its boathouse.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-norse-r1/map-pack-norse-r1.zip",
+              "size": 1155437,
+              "installedSize": 1304221,
+              "fileCount": 23,
+              "sha256": "84414796cad3f2b6f09603f69966ecf3545c84c5179c1c69b2a4ce0dcf68b463"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-byzantine",
+      "kind": "map-pack",
+      "name": "Byzantine",
+      "summary": "8 detailed 3D models. The great domed church, the imperial palace, the gate of the land walls, a triumphal column, a cistern, a monastery church, town houses and tenements.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-byzantine-r1/map-pack-byzantine-r1.zip",
+              "size": 11368572,
+              "installedSize": 12250662,
+              "fileCount": 25,
+              "sha256": "af2584c17b84e4fa6552bbb1d494fec8868d88055fb797a35e98789040e93ee4"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-orthodox",
+      "kind": "map-pack",
+      "name": "Orthodox",
+      "summary": "8 detailed 3D models. An onion-domed cathedral, a church of swirling domes, a wooden church, a bell tower and monastery wall, among log houses, bathhouses and a merchant's mansion.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-orthodox-r1/map-pack-orthodox-r1.zip",
+              "size": 5489027,
+              "installedSize": 6006648,
+              "fileCount": 21,
+              "sha256": "b2e175787af4fa39d9a2f7bfffd5c305a1f0a699de5ac94124bf232f6d5f527a"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-greek",
+      "kind": "map-pack",
+      "name": "Ancient Greece",
+      "summary": "9 detailed 3D models. The great temple and smaller Ionic and round temples, a theatre, a long portico, courtyard and seaside houses, and a war galley.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-greek-r1/map-pack-greek-r1.zip",
+              "size": 2769558,
+              "installedSize": 3035765,
+              "fileCount": 21,
+              "sha256": "d23447ea01cf4bc83f564b9f5c89a83da81ccb41e9172b73756089d184f97909"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-egyptian",
+      "kind": "map-pack",
+      "name": "Ancient Egypt",
+      "summary": "9 detailed 3D models. The great pyramid, the sphinx, a sun temple, obelisks and tomb benches, with mud-brick houses, a noble's house, granaries and a river boat.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-egyptian-r1/map-pack-egyptian-r1.zip",
+              "size": 1055380,
+              "installedSize": 1190278,
+              "fileCount": 21,
+              "sha256": "ee3cbeec2e80bd99324133bcb12c4a98dc855362b01229f041e067f393f76e69"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-coptic",
+      "kind": "map-pack",
+      "name": "Coptic",
+      "summary": "8 detailed 3D models. A desert monastery, a twin-towered church, a church cut from the rock, a round thatched church, carved crosses, the obelisk of Axum and pigeon towers.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-coptic-r1/map-pack-coptic-r1.zip",
+              "size": 2203250,
+              "installedSize": 2393492,
+              "fileCount": 25,
+              "sha256": "c803398bb0f30c17bedbdbcbef8d1cbe24b46a47072d41c55f6159ecd120ac45"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-mesopotamian",
+      "kind": "map-pack",
+      "name": "Mesopotamia",
+      "summary": "9 detailed 3D models. A ziggurat, the blue gate, hanging gardens and the palace of the winged bulls, with courtyard houses, a hall of reeds and a round boat.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-mesopotamian-r1/map-pack-mesopotamian-r1.zip",
+              "size": 2087863,
+              "installedSize": 2246132,
+              "fileCount": 25,
+              "sha256": "cd56fd881f070bc5656ef8d9c7a867ea8fb9bb1f7896d8cb13fe26fe88879d7f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-persian",
+      "kind": "map-pack",
+      "name": "Persia",
+      "summary": "9 detailed 3D models. A columned palace, a royal mosque, a fire temple and a domed bazaar, with wind-tower houses, an ice house, a caravan inn, a garden pavilion and cypresses.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-persian-r1/map-pack-persian-r1.zip",
+              "size": 3298914,
+              "installedSize": 3557161,
+              "fileCount": 27,
+              "sha256": "534183f16a48746b403f9dfc40737ebb82182e1d5d6cc1d165326738d97b5f91"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-desert",
+      "kind": "map-pack",
+      "name": "Arabia",
+      "summary": "13 detailed 3D models. Flat-roofed, tall mud and beehive houses, a desert palace, a domed temple, a bazaar, a caravanserai, cisterns, nomad tents and date palms.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-desert-r1/map-pack-desert-r1.zip",
+              "size": 5510807,
+              "installedSize": 5901972,
+              "fileCount": 27,
+              "sha256": "79eb61acd0da946273ba101357697ca10381761633c440ab9126e0a9e9571f21"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-indian",
+      "kind": "map-pack",
+      "name": "India",
+      "summary": "10 detailed 3D models. Hindu temples with a towering gate, a Buddhist stupa, a marble mausoleum, a red fort palace, a stepwell and an elephant stable, with courtyard and village houses.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-indian-r1/map-pack-indian-r1.zip",
+              "size": 4998572,
+              "installedSize": 5357007,
+              "fileCount": 21,
+              "sha256": "df818fe1bb1c3e90171671f1513be6268c1803b86de7bc5c561e04c83d549f34"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-khmer",
+      "kind": "map-pack",
+      "name": "Khmer",
+      "summary": "7 detailed 3D models. The temple mountain, the gate of faces, a serpent causeway, a lotus shrine and a library by its reservoir, with houses on stilts and fishing huts.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-khmer-r1/map-pack-khmer-r1.zip",
+              "size": 3045268,
+              "installedSize": 3203726,
+              "fileCount": 15,
+              "sha256": "9212e638cd801cedd001c3e956298cd4104836d79d66ab28352c611089ff0901"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-thai",
+      "kind": "map-pack",
+      "name": "Thailand",
+      "summary": "9 detailed 3D models. A temple hall, golden spires, a temple tower and the palace of spires, with teak houses on stilts, open pavilions, spirit houses and a market boat.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-thai-r1/map-pack-thai-r1.zip",
+              "size": 3451813,
+              "installedSize": 3714537,
+              "fileCount": 19,
+              "sha256": "ac04aa85090fa9a1c50321f3ff84a26e9eafd73f3e35d6145845931aa47ab9d1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-chinese",
+      "kind": "map-pack",
+      "name": "China",
+      "summary": "11 detailed 3D models. Courtyard and tiled houses, shop and tea houses, a pagoda, a temple hall, a drum tower, a city gate and a memorial arch, with farmhouses and bamboo.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-chinese-r1/map-pack-chinese-r1.zip",
+              "size": 7571655,
+              "installedSize": 7951354,
+              "fileCount": 25,
+              "sha256": "8e472e498f11a1f5ec4e34485173adf6ea971fc5d8ba7f8ee3b8b9c9a5968bca"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-korean",
+      "kind": "map-pack",
+      "name": "Korea",
+      "summary": "9 detailed 3D models. Hanok and thatched farmhouses, a palace hall, a fortress gate, a granite pagoda, a garden pavilion, village guardians and terraces of crocks.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-korean-r1/map-pack-korean-r1.zip",
+              "size": 3182949,
+              "installedSize": 3370094,
+              "fileCount": 21,
+              "sha256": "f7e3cb118152680b98940b2002170e571c9c97eff0f836d63bdf1ad52419dc23"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-japanese",
+      "kind": "map-pack",
+      "name": "Japan",
+      "summary": "11 detailed 3D models. A castle keep, a shrine with its gate, town houses, curtained shops, a bath house and a lookout tower, with farmhouses, stone lanterns and cherry trees.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-japanese-r1/map-pack-japanese-r1.zip",
+              "size": 5294647,
+              "installedSize": 5589095,
+              "fileCount": 27,
+              "sha256": "a93b64ae2df8f9403df45cd3db7ab0cb216d8b7d802c1989fdbd900d979ab0f3"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-mongol",
+      "kind": "map-pack",
+      "name": "Mongol steppe",
+      "summary": "8 detailed 3D models. Felt gers and family camps, the khan's great ger, a tent temple, tents on carts, horse lines, stone cairns and a watch platform.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-mongol-r1/map-pack-mongol-r1.zip",
+              "size": 630947,
+              "installedSize": 737925,
+              "fileCount": 17,
+              "sha256": "478d019db74f6c0f0a2498ad806f21fe55be361b5163e039ee0f96e50a302887"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-african",
+      "kind": "map-pack",
+      "name": "Africa",
+      "summary": "9 detailed 3D models. The great mud mosque, the great stone enclosure and a forest palace, with round houses, painted compounds, mud town houses, coral houses of the Swahili coast and a royal kraal.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-african-r1/map-pack-african-r1.zip",
+              "size": 1393647,
+              "installedSize": 1547031,
+              "fileCount": 19,
+              "sha256": "733d114da4cf97f6d6a9d3fbc0812f23bacb433e8f0f8e5dc548834f8f89d340"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-native",
+      "kind": "map-pack",
+      "name": "Native America",
+      "summary": "10 detailed 3D models. Tipis, wigwams, longhouses, plank houses, earth lodges and snow houses, a pueblo, a cliff dwelling and totem poles, from many different nations.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-native-r1/map-pack-native-r1.zip",
+              "size": 913725,
+              "installedSize": 1026738,
+              "fileCount": 21,
+              "sha256": "3bf44131faccad16caeec67053baaf21fbeac5d0fe7ca9dd045bcac1aa3dcea9"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-maya",
+      "kind": "map-pack",
+      "name": "Maya",
+      "summary": "8 detailed 3D models. Temple pyramids, the pyramid of the feathered serpent, an observatory, a ball court, a palace of many rooms, a triumphal arch, carved monuments and thatched houses.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-maya-r1/map-pack-maya-r1.zip",
+              "size": 1679534,
+              "installedSize": 1829206,
+              "fileCount": 19,
+              "sha256": "148019979e13b42d9fdc3317d31eca0f042052986ea9bdfde38e5383c4914f6b"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-aztec",
+      "kind": "map-pack",
+      "name": "Aztecs",
+      "summary": "8 detailed 3D models. The great twin temple, the round temple of the wind, the ruler's palace and the skull rack, with courtyard houses, huts, floating gardens and market canoes.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-aztec-r1/map-pack-aztec-r1.zip",
+              "size": 1493448,
+              "installedSize": 1621129,
+              "fileCount": 19,
+              "sha256": "0f1d0fea609ea9ab9fd2c81e0feee57fa37397597463e477782fad8fc62ff7fa"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-inca",
+      "kind": "map-pack",
+      "name": "Inca",
+      "summary": "9 detailed 3D models. The temple of the sun, a fortress of great fitted stones, terraces, a sun stone, storehouses and family courtyards, with a rope bridge and a reed boat.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-inca-r1/map-pack-inca-r1.zip",
+              "size": 1046605,
+              "installedSize": 1145757,
+              "fileCount": 19,
+              "sha256": "b2abcea8f726912c346fb44eb81201aa9b79f71ec2c7f69919c55aedaa0fad4f"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-polynesian",
+      "kind": "map-pack",
+      "name": "Polynesia",
+      "summary": "8 detailed 3D models. A carved meeting house, open houses, stone temple platforms, great stone statues, a fortified village gate, a double canoe and coconut palms.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-polynesian-r1/map-pack-polynesian-r1.zip",
+              "size": 609557,
+              "installedSize": 682958,
+              "fileCount": 17,
+              "sha256": "03b0ffc3282121c752777c42a09bf35d74312df19913d6ed898a9bc88b2ec26d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-orcs",
+      "kind": "map-pack",
+      "name": "Orcs",
+      "summary": "16 detailed 3D models. Hide yurts, bone huts and log dens around the warchief's hall, with a war smithy, a brew house, beast pens, spiked watchtowers, a great totem and a gate of tusks.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-orcs-r1/map-pack-orcs-r1.zip",
+              "size": 1658226,
+              "installedSize": 1883204,
+              "fileCount": 33,
+              "sha256": "82f8a9f7758a532b74b40bec2effdf6f04de8076c52fcdb8ff5607affa7fdb13"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-halflings",
+      "kind": "map-pack",
+      "name": "Halflings",
+      "summary": "13 detailed 3D models. Burrows great and small with round doors, round cottages, a village inn, a baker and grocer, a party tree, a field windmill, garden sheds and lantern posts.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-halflings-r1/map-pack-halflings-r1.zip",
+              "size": 2052444,
+              "installedSize": 2300540,
+              "fileCount": 27,
+              "sha256": "9535bfc82904d776f6ec7162780f0d33408453c1de2f836487dd1ff1108008f7"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-harbour",
+      "kind": "map-pack",
+      "name": "Harbours and ships",
+      "summary": "13 detailed 3D models. A stone quay, a long pier, warehouses, a treadwheel crane, boathouses, net sheds and a lighthouse, with a caravel, a cog, a dhow, a junk and fishing boats.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-harbour-r1/map-pack-harbour-r1.zip",
+              "size": 2796724,
+              "installedSize": 3051522,
+              "fileCount": 27,
+              "sha256": "41a69048fc6a686cf22b5212fe76106613823937f1ab9a68313fcffd980fe379"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "map-pack-ruins",
+      "kind": "map-pack",
+      "name": "Ruins",
+      "summary": "8 detailed 3D models. A ruined keep, abbey and cottage, a broken tower, a standing arch, fallen columns, old walls and heaps of stones, to scatter over any land.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-ruins-r1/map-pack-ruins-r1.zip",
+              "size": 2265463,
+              "installedSize": 2390747,
+              "fileCount": 17,
+              "sha256": "c00a7ef4da930ca4f4eeb404fd4c109af6444ea6952fb2947f00916760ccb290"
             }
           }
         }
