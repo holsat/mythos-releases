@@ -1,98 +1,8 @@
 {
   "catalogVersion": 1,
-  "sequence": 3,
-  "signedAt": "2026-12-23T19:07:33Z",
+  "sequence": 6,
+  "signedAt": "2026-12-24T16:11:12Z",
   "plugins": [
-    {
-      "id": "language-es",
-      "kind": "language",
-      "languageCode": "es",
-      "name": "Español",
-      "summary": "Español translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
-      "tier": "standard",
-      "licence": "Proprietary",
-      "requires": [],
-      "unsafe": false,
-      "versions": [
-        {
-          "release": 2,
-          "version": "2.0",
-          "minMythosVersion": "0.3.2",
-          "notes": "Release 2: machine-drafted translation.",
-          "unsafe": false,
-          "packages": {
-            "any": {
-              "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r2/language-es-r2.zip",
-              "size": 300577,
-              "installedSize": 1212554,
-              "fileCount": 36,
-              "sha256": "3adf3152d9773418793cf7fe9479048e4f6e18f69fa5ab9cb48e80bd35c265cb"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "language-fr",
-      "kind": "language",
-      "languageCode": "fr",
-      "name": "Français",
-      "summary": "Français translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
-      "tier": "standard",
-      "licence": "Proprietary",
-      "requires": [],
-      "unsafe": false,
-      "versions": [
-        {
-          "release": 2,
-          "version": "2.0",
-          "minMythosVersion": "0.3.2",
-          "notes": "Release 2: machine-drafted translation.",
-          "unsafe": false,
-          "packages": {
-            "any": {
-              "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r2/language-fr-r2.zip",
-              "size": 307971,
-              "installedSize": 1250649,
-              "fileCount": 36,
-              "sha256": "22d961d57e9a6f8f86cb252a253c03ac034cac4f4696569e1983b96b3f8d74bc"
-            }
-          }
-        }
-      ]
-    },
-    {
-      "id": "language-pt-br",
-      "kind": "language",
-      "languageCode": "pt-BR",
-      "name": "Português (Brasil)",
-      "summary": "Português (Brasil) translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
-      "tier": "standard",
-      "licence": "Proprietary",
-      "requires": [],
-      "unsafe": false,
-      "versions": [
-        {
-          "release": 1,
-          "version": "1.0",
-          "minMythosVersion": "0.3.2",
-          "notes": "Release 1: machine-drafted translation.",
-          "unsafe": false,
-          "packages": {
-            "any": {
-              "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-pt-br-r1/language-pt-br-r1.zip",
-              "size": 300275,
-              "installedSize": 1212817,
-              "fileCount": 36,
-              "sha256": "6144a807d05732c5f90adb8d99414638220b7b3863bca5750a3922f5e6fe23f7"
-            }
-          }
-        }
-      ]
-    },
     {
       "id": "map-pack-middle-ages",
       "kind": "map-pack",
@@ -120,7 +30,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Europe",
+        "models": 17,
+        "picture": {
+          "file": "map-pack-middle-ages-de2c2400.webp",
+          "size": 65272,
+          "sha256": "de2c2400a17f3581a23b4ec8a4373355cf6f68a4eaad1cf6c39553b52481b3fa"
+        },
+        "parts": {
+          "names": [
+            "Church",
+            "Jettied town house",
+            "Inn",
+            "Thatched cottage"
+          ],
+          "picture": {
+            "file": "map-pack-middle-ages-parts-939c1e2f.webp",
+            "size": 28376,
+            "sha256": "939c1e2fa7e064f10c0bc83bd98567ff56e58793b39528a51e1133ae8f63e7ac"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-norse",
@@ -149,7 +81,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Europe",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-norse-bde48802.webp",
+          "size": 49160,
+          "sha256": "bde488028580516eebad26ae67359430726088e23cb7a87ae84a8a5df06d84e5"
+        },
+        "parts": {
+          "names": [
+            "Stave church",
+            "Longhouse",
+            "Turf house",
+            "Runestone"
+          ],
+          "picture": {
+            "file": "map-pack-norse-parts-c947f651.webp",
+            "size": 20836,
+            "sha256": "c947f651b335d91aa622d61ab28caf6351246d168b5f8ad27ac626e696623f68"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-byzantine",
@@ -178,7 +132,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Europe",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-byzantine-2248e64d.webp",
+          "size": 86594,
+          "sha256": "2248e64d894f94cffbb5ef487d31b8e8f4a62f86f33e194f08a98491261e8d7b"
+        },
+        "parts": {
+          "names": [
+            "Great domed church",
+            "Tenement",
+            "Town house",
+            "Monastery church"
+          ],
+          "picture": {
+            "file": "map-pack-byzantine-parts-4af40b88.webp",
+            "size": 33854,
+            "sha256": "4af40b8830fae4bd0d1ec342369f7028dee0fde82dc0b82640940aa0cb7a3ea0"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-orthodox",
@@ -207,7 +183,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Europe",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-orthodox-1313da87.webp",
+          "size": 61132,
+          "sha256": "1313da87afbe2467307bf9814d677b834370ff33987edff34b84255a048909a0"
+        },
+        "parts": {
+          "names": [
+            "Swirling-domed church",
+            "Log house",
+            "Bell tower",
+            "Merchant's log mansion"
+          ],
+          "picture": {
+            "file": "map-pack-orthodox-parts-f6437de6.webp",
+            "size": 25324,
+            "sha256": "f6437de6bcb76872102bf528c37f1895aeeb554b21caba47dd58bd1b2b274940"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-greek",
@@ -236,7 +234,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Europe",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-greek-b66a69c8.webp",
+          "size": 82952,
+          "sha256": "b66a69c8a168bd308980f84286275e5af0563a3785230cf0cbbca124dac0f887"
+        },
+        "parts": {
+          "names": [
+            "Great temple",
+            "Ionic temple",
+            "Round temple",
+            "Courtyard house"
+          ],
+          "picture": {
+            "file": "map-pack-greek-parts-1966503f.webp",
+            "size": 28248,
+            "sha256": "1966503f471d4ca7c5296a2ebf619a262681886a9855240d0bf07ad2968791d7"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-egyptian",
@@ -265,7 +285,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Africa and the Near East",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-egyptian-0e349575.webp",
+          "size": 78366,
+          "sha256": "0e349575c5f85b2b7380bb34679de500b9a377d813e2a925308717f410414e45"
+        },
+        "parts": {
+          "names": [
+            "Sphinx",
+            "Great pyramid",
+            "Obelisk",
+            "Mud-brick house"
+          ],
+          "picture": {
+            "file": "map-pack-egyptian-parts-8c25d898.webp",
+            "size": 20160,
+            "sha256": "8c25d898fbe4b458ba221a903df7e06c9f4fa711bacc1e5eb6d89243635b40f4"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-coptic",
@@ -294,7 +336,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Africa and the Near East",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-coptic-26b866c1.webp",
+          "size": 77880,
+          "sha256": "26b866c1b6eaa36a1970773ac017b4c9e06a92a32433ca1acc5c2db07d36a2d5"
+        },
+        "parts": {
+          "names": [
+            "Twin-towered church",
+            "Desert monastery",
+            "Round thatched church",
+            "Carved stone cross"
+          ],
+          "picture": {
+            "file": "map-pack-coptic-parts-8fe7efbb.webp",
+            "size": 23166,
+            "sha256": "8fe7efbb94b8a15c7cfbcda27863808404adf1afe01ca882d8fe08da32711327"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-mesopotamian",
@@ -323,7 +387,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Africa and the Near East",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-mesopotamian-e82bd980.webp",
+          "size": 94368,
+          "sha256": "e82bd98060b52f2b9615089fc96457d0b3d39616cfd63e82aac6429123d02920"
+        },
+        "parts": {
+          "names": [
+            "Blue gate",
+            "Ziggurat",
+            "Courtyard house",
+            "Winged guardian"
+          ],
+          "picture": {
+            "file": "map-pack-mesopotamian-parts-7794851a.webp",
+            "size": 25880,
+            "sha256": "7794851a01f0fe0f116502965a2e30578d9df1e094c1002292849b4deafe88e9"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-persian",
@@ -352,7 +438,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Africa and the Near East",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-persian-32eff66e.webp",
+          "size": 53014,
+          "sha256": "32eff66ef8e41e90d0153b710646d34953d5bf8b6ca6a02b4bae0b32d51880ea"
+        },
+        "parts": {
+          "names": [
+            "Royal mosque",
+            "Wind-tower house",
+            "Garden pavilion",
+            "Cypresses"
+          ],
+          "picture": {
+            "file": "map-pack-persian-parts-1d80526a.webp",
+            "size": 23732,
+            "sha256": "1d80526a3545e120c7c8049a64124cfe712f00e34c71502a733cf758ab2f9c6e"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-desert",
@@ -381,7 +489,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Africa and the Near East",
+        "models": 13,
+        "picture": {
+          "file": "map-pack-desert-bbe41b52.webp",
+          "size": 56222,
+          "sha256": "bbe41b52f1eeaefc074936487fd3b53b14bb83e0d9a0a189ed6d18ce7f52e89e"
+        },
+        "parts": {
+          "names": [
+            "Domed temple",
+            "Tall mud house",
+            "Desert watchtower",
+            "Date palms"
+          ],
+          "picture": {
+            "file": "map-pack-desert-parts-8c4e6fc0.webp",
+            "size": 26432,
+            "sha256": "8c4e6fc0f88ca4863567231c67d4a3dd7af38be6bc4b24f0735ebee0ac2de1f5"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-indian",
@@ -410,7 +540,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 10,
+        "picture": {
+          "file": "map-pack-indian-b8599fa9.webp",
+          "size": 63088,
+          "sha256": "b8599fa95af94c542c52c22907e6f683eacb55b8dd79bf33d691e6cd9a9e60da"
+        },
+        "parts": {
+          "names": [
+            "Marble mausoleum",
+            "Gate tower temple",
+            "Hindu temple",
+            "Buddhist stupa"
+          ],
+          "picture": {
+            "file": "map-pack-indian-parts-45af353e.webp",
+            "size": 28666,
+            "sha256": "45af353ea36caa7377749035481504658056308acb57ccb9e99c07fe28d6e211"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-khmer",
@@ -439,7 +591,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 7,
+        "picture": {
+          "file": "map-pack-khmer-86682c9e.webp",
+          "size": 71198,
+          "sha256": "86682c9eb0b6832b71507b4d98b112e3909cff4ec3a671f1268d90e1274c149c"
+        },
+        "parts": {
+          "names": [
+            "Gate of faces",
+            "Stilt house",
+            "Lotus shrine",
+            "Reservoir library"
+          ],
+          "picture": {
+            "file": "map-pack-khmer-parts-fea74799.webp",
+            "size": 24798,
+            "sha256": "fea747995b1c221ce2b3cde8af353f43977a626bd9953bced8d2b77a94aa2d4b"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-thai",
@@ -468,7 +642,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-thai-722fcbb9.webp",
+          "size": 76266,
+          "sha256": "722fcbb9b40eb3fd7ee303111a7fa2edb79565ac013f791d1e298b57757ecee9"
+        },
+        "parts": {
+          "names": [
+            "Golden spire",
+            "Temple hall",
+            "Temple tower",
+            "Open pavilion"
+          ],
+          "picture": {
+            "file": "map-pack-thai-parts-8a9665e4.webp",
+            "size": 26798,
+            "sha256": "8a9665e4f81eaebe87940e92563f965a3fca740c07c7cb1d4cc578a2908f432f"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-chinese",
@@ -497,7 +693,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 11,
+        "picture": {
+          "file": "map-pack-chinese-c5533f87.webp",
+          "size": 76286,
+          "sha256": "c5533f8710b47c776558e82fa21b243096db5f524a348c29dd23516610f0aae6"
+        },
+        "parts": {
+          "names": [
+            "Pagoda",
+            "Temple hall",
+            "Tea house",
+            "Memorial arch"
+          ],
+          "picture": {
+            "file": "map-pack-chinese-parts-0cc39d55.webp",
+            "size": 33448,
+            "sha256": "0cc39d5511e243ad2838674e829587c6217ede02ffffa8634000079df2250267"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-korean",
@@ -526,7 +744,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-korean-38cb8b21.webp",
+          "size": 106768,
+          "sha256": "38cb8b2199c96c414321f86657184b22cf7aabf438f0101141b420df7a2a66c1"
+        },
+        "parts": {
+          "names": [
+            "Palace hall",
+            "Hanok",
+            "Granite pagoda",
+            "Garden pavilion"
+          ],
+          "picture": {
+            "file": "map-pack-korean-parts-6cc9ddb4.webp",
+            "size": 28094,
+            "sha256": "6cc9ddb4ced394cfe879aaf6acdce4ae811e6db0471135e1afb68e661f878eaf"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-japanese",
@@ -555,7 +795,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 11,
+        "picture": {
+          "file": "map-pack-japanese-278e041c.webp",
+          "size": 65952,
+          "sha256": "278e041c4565851a22ee3092457ce4338ef7aac4c2e98712eade15e5d16f4683"
+        },
+        "parts": {
+          "names": [
+            "Castle keep",
+            "Cherry tree",
+            "Town house",
+            "Stone lantern"
+          ],
+          "picture": {
+            "file": "map-pack-japanese-parts-7f6ffc9b.webp",
+            "size": 29550,
+            "sha256": "7f6ffc9b1041614c7474e2b49730dc76329a90a51b9b754817ca9280434386df"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-mongol",
@@ -584,7 +846,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Asia",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-mongol-8588c472.webp",
+          "size": 53650,
+          "sha256": "8588c472b5af5ed6cb615841ba02cf0847bcbb8215d161f832169f77f24b6e87"
+        },
+        "parts": {
+          "names": [
+            "Khan's great ger",
+            "Felt ger",
+            "Stone cairn",
+            "Horse line"
+          ],
+          "picture": {
+            "file": "map-pack-mongol-parts-52388a6c.webp",
+            "size": 20046,
+            "sha256": "52388a6cba35439ed18760ff46137a22b861a2262738b58b3721b60fe7ad1d4d"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-african",
@@ -613,7 +897,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Africa and the Near East",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-african-36002e7a.webp",
+          "size": 76134,
+          "sha256": "36002e7a404d7cab740186c3ca29b7499f8312042d2e39f66a1cb291d6502a93"
+        },
+        "parts": {
+          "names": [
+            "Great mud mosque",
+            "Round houses",
+            "Mud town house",
+            "Granary"
+          ],
+          "picture": {
+            "file": "map-pack-african-parts-3313f425.webp",
+            "size": 24914,
+            "sha256": "3313f4254e4021eaa97a3b9c7052999135b82c8486a1e6d236b6ffb40461393d"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-native",
@@ -642,7 +948,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Americas and the Pacific",
+        "models": 10,
+        "picture": {
+          "file": "map-pack-native-615a6e6f.webp",
+          "size": 78056,
+          "sha256": "615a6e6f346f6c7916a648ac42fd344fb34ea571963ae559e872d44bc4fa23e9"
+        },
+        "parts": {
+          "names": [
+            "Tipi camp",
+            "Totem pole",
+            "Plank house",
+            "Tipi"
+          ],
+          "picture": {
+            "file": "map-pack-native-parts-c7af093a.webp",
+            "size": 19986,
+            "sha256": "c7af093a2a8616face24866dd1b2771e316b4ad62074c4b50a0e5336279bcc72"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-maya",
@@ -671,7 +999,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Americas and the Pacific",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-maya-c46e2196.webp",
+          "size": 69836,
+          "sha256": "c46e2196acd4959d7f5bd50c0d698bdd206fd6867989a8a8aee0f42d1ed6e397"
+        },
+        "parts": {
+          "names": [
+            "Temple pyramid",
+            "Feathered serpent pyramid",
+            "Thatched house",
+            "Carved monument"
+          ],
+          "picture": {
+            "file": "map-pack-maya-parts-afafa5d5.webp",
+            "size": 24114,
+            "sha256": "afafa5d54632ac2dc8e8ce109e21e4d8b45d530d2ad0772f3127e469c935475b"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-aztec",
@@ -700,7 +1050,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Americas and the Pacific",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-aztec-87d2b20b.webp",
+          "size": 76802,
+          "sha256": "87d2b20b193b0acbe319544e66cb9b5d193436c7b3fc803795af89c022f2fa00"
+        },
+        "parts": {
+          "names": [
+            "Great twin temple",
+            "Courtyard house",
+            "Temple of the wind",
+            "Thatched hut"
+          ],
+          "picture": {
+            "file": "map-pack-aztec-parts-c8f38fca.webp",
+            "size": 24664,
+            "sha256": "c8f38fcab773c6cd1c3857240ed20dbb875a2ccdd642b16aa2f1fc90d0ee8394"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-inca",
@@ -729,7 +1101,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Americas and the Pacific",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-inca-c948af59.webp",
+          "size": 83250,
+          "sha256": "c948af593497dcdc9af02f320ae88de2be2ea5bb699f2fb8b0a265c5dbcfff0c"
+        },
+        "parts": {
+          "names": [
+            "Temple of the sun",
+            "Family courtyard",
+            "Storehouses",
+            "Sun stone"
+          ],
+          "picture": {
+            "file": "map-pack-inca-parts-4a551aec.webp",
+            "size": 22592,
+            "sha256": "4a551aec4d649944b414fcf72797d98104e2ba9650458166689e0898701860c0"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-polynesian",
@@ -758,7 +1152,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Americas and the Pacific",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-polynesian-24555e7f.webp",
+          "size": 82222,
+          "sha256": "24555e7f2b89b98bd5241aa5998adfc2b8cd487fd141a2e8f2ae771bf04bac80"
+        },
+        "parts": {
+          "names": [
+            "Carved meeting house",
+            "Coconut palms",
+            "Open house",
+            "Great stone statues"
+          ],
+          "picture": {
+            "file": "map-pack-polynesian-parts-4493e4e8.webp",
+            "size": 22350,
+            "sha256": "4493e4e89811627a740cb6c9fd116f12facf79bb58be657e7137687f04e2fe51"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-orcs",
@@ -787,7 +1203,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Fantasy peoples",
+        "models": 16,
+        "picture": {
+          "file": "map-pack-orcs-f9ea3ee2.webp",
+          "size": 76558,
+          "sha256": "f9ea3ee204b9adef463e93f536a039e1468708d6e3063c027817d88c92f76477"
+        },
+        "parts": {
+          "names": [
+            "Hall of the warchief",
+            "Spiked watchtower",
+            "Hide yurt",
+            "Great totem"
+          ],
+          "picture": {
+            "file": "map-pack-orcs-parts-d9f4ff7d.webp",
+            "size": 29670,
+            "sha256": "d9f4ff7d0d1e25a843f4fc0d9ef98d77c0141e837c1eb82c5351003addcb2759"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-halflings",
@@ -816,7 +1254,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Fantasy peoples",
+        "models": 13,
+        "picture": {
+          "file": "map-pack-halflings-aa16d285.webp",
+          "size": 101078,
+          "sha256": "aa16d28551a288d1445afeecf085fca4bcecc3b87c1ebe6d427676a77a1cfd29"
+        },
+        "parts": {
+          "names": [
+            "Great burrow",
+            "Round cottage",
+            "Party tree",
+            "Burrow with a porch"
+          ],
+          "picture": {
+            "file": "map-pack-halflings-parts-43b04608.webp",
+            "size": 29426,
+            "sha256": "43b04608ab05eddeef069c3b9b70a29871470eb2765743900dbb4e87d2d3d453"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-harbour",
@@ -845,7 +1305,29 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Scenery",
+        "models": 13,
+        "picture": {
+          "file": "map-pack-harbour-3cdb8a9f.webp",
+          "size": 71128,
+          "sha256": "3cdb8a9fc95a5b805522d41417c798ac2cb3d3541d67f719680b2a0770aed7af"
+        },
+        "parts": {
+          "names": [
+            "Caravel",
+            "Lighthouse",
+            "Warehouse",
+            "Treadwheel crane"
+          ],
+          "picture": {
+            "file": "map-pack-harbour-parts-d09c4f88.webp",
+            "size": 21918,
+            "sha256": "d09c4f88207fdd2d3373cdf54853143a6f4da429675321ec8a27bdc452377971"
+          }
+        }
+      }
     },
     {
       "id": "map-pack-ruins",
@@ -874,7 +1356,140 @@
             }
           }
         }
-      ]
+      ],
+      "gallery": {
+        "section": "Scenery",
+        "models": 8,
+        "picture": {
+          "file": "map-pack-ruins-2709e171.webp",
+          "size": 97524,
+          "sha256": "2709e171813df7dc4b64be4a9f5e161fcef5203aba9f06d93b6cc39fb01a1672"
+        },
+        "parts": {
+          "names": [
+            "Ruined abbey",
+            "Broken tower",
+            "Ruined keep",
+            "Standing arch"
+          ],
+          "picture": {
+            "file": "map-pack-ruins-parts-dd704006.webp",
+            "size": 29152,
+            "sha256": "dd704006d13b804ed14a83ad2192bad5201d96cf08517b7ace36565a6467b4b5"
+          }
+        }
+      }
+    },
+    {
+      "id": "language-es",
+      "kind": "language",
+      "languageCode": "es",
+      "name": "Español",
+      "summary": "Español translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 3,
+          "version": "3.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 3: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r3/language-es-r3.zip",
+              "size": 373069,
+              "installedSize": 1461557,
+              "fileCount": 37,
+              "sha256": "0adf9e27dd4aa04cdd07c798e8a219e89736b902d7d48d33710d9d2ee91a326c"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "language-es-84293feb.webp",
+          "size": 27862,
+          "sha256": "84293feb7506a0a68bb810e04030f81ca276dc3f0bb8a7e17410c991b28e3b86"
+        }
+      }
+    },
+    {
+      "id": "language-fr",
+      "kind": "language",
+      "languageCode": "fr",
+      "name": "Français",
+      "summary": "Français translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 3,
+          "version": "3.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 3: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r3/language-fr-r3.zip",
+              "size": 382497,
+              "installedSize": 1510180,
+              "fileCount": 37,
+              "sha256": "1b0040025a6737dd5891b92e363f2f4e9f4d8dff96ffad1762b96d46c9c782fa"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "language-fr-52e7e75a.webp",
+          "size": 14980,
+          "sha256": "52e7e75a56c914cd2fbd22c86ba54e921bcf435c5df2d2677a29f008368b46f9"
+        }
+      }
+    },
+    {
+      "id": "language-pt-br",
+      "kind": "language",
+      "languageCode": "pt-BR",
+      "name": "Português (Brasil)",
+      "summary": "Português (Brasil) translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 2,
+          "version": "2.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 2: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-pt-br-r2/language-pt-br-r2.zip",
+              "size": 372334,
+              "installedSize": 1458795,
+              "fileCount": 37,
+              "sha256": "45a81bf41bd4561c548e19118a228f7b4b2ce28e8100bab67b63e277b900e839"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "language-pt-br-178c109b.webp",
+          "size": 28278,
+          "sha256": "178c109b96f7f2c2fb9bc53ffdfcc34435cdb07ecdb9e9e4f8d6b9e6ac4ee899"
+        }
+      }
     }
   ]
 }
