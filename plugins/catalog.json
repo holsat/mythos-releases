@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
-  "sequence": 7,
-  "signedAt": "2026-12-25T02:20:19Z",
+  "sequence": 8,
+  "signedAt": "2026-12-25T14:27:34Z",
   "plugins": [
     {
       "id": "map-pack-middle-ages",
@@ -1488,6 +1488,120 @@
           "file": "language-pt-br-178c109b.webp",
           "size": 28278,
           "sha256": "178c109b96f7f2c2fb9bc53ffdfcc34435cdb07ecdb9e9e4f8d6b9e6ac4ee899"
+        }
+      }
+    },
+    {
+      "id": "map-pack-wildlife",
+      "kind": "map-pack",
+      "name": "Wild animals and birds",
+      "summary": "Antelope, bison, musk oxen, giraffes, elephants, big cats, bears, boar, hippos, whales, lizards and snakes, with eagles, hawks, vultures, geese, ducks, crows, ravens and gulls. They live where the land suits them.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-wildlife-r1/map-pack-wildlife-r1.zip",
+              "size": 13986362,
+              "installedSize": 24014581,
+              "fileCount": 43,
+              "sha256": "d0e5cb71d30764b34d64aaf3c9855779f4d49709795a1bfa0cefc7e01ffc4aa8"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "section": "Animals",
+        "models": 21,
+        "picture": {
+          "file": "map-pack-wildlife-88b53cc4.webp",
+          "size": 38846,
+          "sha256": "88b53cc4476656d11b73b8941477f1ddb6f558bde0f76d7d35e1e8c7cd931b46"
+        }
+      }
+    },
+    {
+      "id": "map-pack-ancient",
+      "kind": "map-pack",
+      "name": "Dinosaurs and early animals",
+      "summary": "Horned, armoured, crested, long-necked and hunting dinosaurs, a flying reptile, a sea reptile, a great armoured fish and an early amphibian. Worlds in their early ages fill with them.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-ancient-r1/map-pack-ancient-r1.zip",
+              "size": 7127169,
+              "installedSize": 12067091,
+              "fileCount": 19,
+              "sha256": "dd10754182e2ad246ca0b02a0349d4b62b79a570d69e421baf2d2613608917b9"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "section": "Animals",
+        "models": 9,
+        "picture": {
+          "file": "map-pack-ancient-3dcf7642.webp",
+          "size": 59924,
+          "sha256": "3dcf7642d54c904d62944b2fe2c6a9889a065f1e8f3823c0b91a5c4a39a4e2d3"
+        }
+      }
+    },
+    {
+      "id": "map-pack-fantasy",
+      "kind": "map-pack",
+      "name": "Fantasy creatures",
+      "summary": "A dragon, a mossy troll, an orc and a goblin. Set them down on any map or choose them for animals of your own: bands of trolls, orcs and goblins then raid villages and herds. They only live in worlds where you add them.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/map-pack-fantasy-r1/map-pack-fantasy-r1.zip",
+              "size": 7815140,
+              "installedSize": 12789885,
+              "fileCount": 11,
+              "sha256": "80e24c38df35c51131a391b30f37a6d65772d4e75fa05e620edf8b1f2b0de96c"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "section": "Animals",
+        "models": 4,
+        "picture": {
+          "file": "map-pack-fantasy-6a23eb72.webp",
+          "size": 83134,
+          "sha256": "6a23eb72019ea288fa8144f9a6c69045936987aa4b1a678949f2675806c1a720"
         }
       }
     }
