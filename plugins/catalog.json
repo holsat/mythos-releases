@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
-  "sequence": 8,
-  "signedAt": "2026-12-25T14:27:34Z",
+  "sequence": 9,
+  "signedAt": "2026-12-26T02:06:20Z",
   "plugins": [
     {
       "id": "map-pack-middle-ages",
@@ -1381,117 +1381,6 @@
       }
     },
     {
-      "id": "language-es",
-      "kind": "language",
-      "languageCode": "es",
-      "name": "Español",
-      "summary": "Español translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
-      "tier": "standard",
-      "licence": "Proprietary",
-      "requires": [],
-      "unsafe": false,
-      "versions": [
-        {
-          "release": 4,
-          "version": "4.0",
-          "minMythosVersion": "0.3.2",
-          "notes": "Release 4: machine-drafted translation.",
-          "unsafe": false,
-          "packages": {
-            "any": {
-              "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r4/language-es-r4.zip",
-              "size": 378595,
-              "installedSize": 1479972,
-              "fileCount": 37,
-              "sha256": "a90649fb9b21ea1d4226bdf8edf8587a23de7f7f5dddcd41cdb433fdfd2abe3f"
-            }
-          }
-        }
-      ],
-      "gallery": {
-        "picture": {
-          "file": "language-es-84293feb.webp",
-          "size": 27862,
-          "sha256": "84293feb7506a0a68bb810e04030f81ca276dc3f0bb8a7e17410c991b28e3b86"
-        }
-      }
-    },
-    {
-      "id": "language-fr",
-      "kind": "language",
-      "languageCode": "fr",
-      "name": "Français",
-      "summary": "Français translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
-      "tier": "standard",
-      "licence": "Proprietary",
-      "requires": [],
-      "unsafe": false,
-      "versions": [
-        {
-          "release": 4,
-          "version": "4.0",
-          "minMythosVersion": "0.3.2",
-          "notes": "Release 4: machine-drafted translation.",
-          "unsafe": false,
-          "packages": {
-            "any": {
-              "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r4/language-fr-r4.zip",
-              "size": 388093,
-              "installedSize": 1529728,
-              "fileCount": 37,
-              "sha256": "8c4cc88e2c9b8cc1dad75434688a8f55068cee1907957853c4d16e5617b0e6f9"
-            }
-          }
-        }
-      ],
-      "gallery": {
-        "picture": {
-          "file": "language-fr-52e7e75a.webp",
-          "size": 14980,
-          "sha256": "52e7e75a56c914cd2fbd22c86ba54e921bcf435c5df2d2677a29f008368b46f9"
-        }
-      }
-    },
-    {
-      "id": "language-pt-br",
-      "kind": "language",
-      "languageCode": "pt-BR",
-      "name": "Português (Brasil)",
-      "summary": "Português (Brasil) translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
-      "tier": "standard",
-      "licence": "Proprietary",
-      "requires": [],
-      "unsafe": false,
-      "versions": [
-        {
-          "release": 3,
-          "version": "3.0",
-          "minMythosVersion": "0.3.2",
-          "notes": "Release 3: machine-drafted translation.",
-          "unsafe": false,
-          "packages": {
-            "any": {
-              "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-pt-br-r3/language-pt-br-r3.zip",
-              "size": 377781,
-              "installedSize": 1476696,
-              "fileCount": 37,
-              "sha256": "e96c3a955cba11e20a5b41341c9b1e0547972a4f6871917e3bf0ad2a2c44da2d"
-            }
-          }
-        }
-      ],
-      "gallery": {
-        "picture": {
-          "file": "language-pt-br-178c109b.webp",
-          "size": 28278,
-          "sha256": "178c109b96f7f2c2fb9bc53ffdfcc34435cdb07ecdb9e9e4f8d6b9e6ac4ee899"
-        }
-      }
-    },
-    {
       "id": "map-pack-wildlife",
       "kind": "map-pack",
       "name": "Wild animals and birds",
@@ -1602,6 +1491,117 @@
           "file": "map-pack-fantasy-6a23eb72.webp",
           "size": 83134,
           "sha256": "6a23eb72019ea288fa8144f9a6c69045936987aa4b1a678949f2675806c1a720"
+        }
+      }
+    },
+    {
+      "id": "language-es",
+      "kind": "language",
+      "languageCode": "es",
+      "name": "Español",
+      "summary": "Español translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 5,
+          "version": "5.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 5: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r5/language-es-r5.zip",
+              "size": 388867,
+              "installedSize": 1515575,
+              "fileCount": 37,
+              "sha256": "423240fc6f99751de461950a407318601e5aa03203aba280c84aed8cfb195a1c"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "language-es-84293feb.webp",
+          "size": 27862,
+          "sha256": "84293feb7506a0a68bb810e04030f81ca276dc3f0bb8a7e17410c991b28e3b86"
+        }
+      }
+    },
+    {
+      "id": "language-fr",
+      "kind": "language",
+      "languageCode": "fr",
+      "name": "Français",
+      "summary": "Français translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 5,
+          "version": "5.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 5: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r5/language-fr-r5.zip",
+              "size": 399078,
+              "installedSize": 1567390,
+              "fileCount": 37,
+              "sha256": "804c7ea1d78785588cfe91c29a2144ad700c2d29e37b2c27f11314ecd1d417c9"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "language-fr-52e7e75a.webp",
+          "size": 14980,
+          "sha256": "52e7e75a56c914cd2fbd22c86ba54e921bcf435c5df2d2677a29f008368b46f9"
+        }
+      }
+    },
+    {
+      "id": "language-pt-br",
+      "kind": "language",
+      "languageCode": "pt-BR",
+      "name": "Português (Brasil)",
+      "summary": "Português (Brasil) translation of Mythos. Machine-drafted and not yet reviewed by a native speaker.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 4,
+          "version": "4.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 4: machine-drafted translation.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-pt-br-r4/language-pt-br-r4.zip",
+              "size": 388069,
+              "installedSize": 1511893,
+              "fileCount": 37,
+              "sha256": "7903cf9e21d6e166dc382517100123f4f72f84b5e36e583cd98177a5112a9265"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "language-pt-br-178c109b.webp",
+          "size": 28278,
+          "sha256": "178c109b96f7f2c2fb9bc53ffdfcc34435cdb07ecdb9e9e4f8d6b9e6ac4ee899"
         }
       }
     }
