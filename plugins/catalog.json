@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
-  "sequence": 9,
-  "signedAt": "2026-12-26T02:06:20Z",
+  "sequence": 10,
+  "signedAt": "2026-12-28T18:10:39Z",
   "plugins": [
     {
       "id": "map-pack-middle-ages",
@@ -1506,19 +1506,19 @@
       "unsafe": false,
       "versions": [
         {
-          "release": 5,
-          "version": "5.0",
+          "release": 6,
+          "version": "6.0",
           "minMythosVersion": "0.3.2",
-          "notes": "Release 5: machine-drafted translation.",
+          "notes": "Release 6: machine-drafted translation.",
           "unsafe": false,
           "packages": {
             "any": {
               "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r5/language-es-r5.zip",
-              "size": 388867,
-              "installedSize": 1515575,
-              "fileCount": 37,
-              "sha256": "423240fc6f99751de461950a407318601e5aa03203aba280c84aed8cfb195a1c"
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-es-r6/language-es-r6.zip",
+              "size": 400129,
+              "installedSize": 1554041,
+              "fileCount": 39,
+              "sha256": "8af4560e4a4f65dbcce7b98922d20acbee3b1fed63cf356786cfc57dada5e3bb"
             }
           }
         }
@@ -1543,19 +1543,19 @@
       "unsafe": false,
       "versions": [
         {
-          "release": 5,
-          "version": "5.0",
+          "release": 6,
+          "version": "6.0",
           "minMythosVersion": "0.3.2",
-          "notes": "Release 5: machine-drafted translation.",
+          "notes": "Release 6: machine-drafted translation.",
           "unsafe": false,
           "packages": {
             "any": {
               "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r5/language-fr-r5.zip",
-              "size": 399078,
-              "installedSize": 1567390,
-              "fileCount": 37,
-              "sha256": "804c7ea1d78785588cfe91c29a2144ad700c2d29e37b2c27f11314ecd1d417c9"
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-fr-r6/language-fr-r6.zip",
+              "size": 410820,
+              "installedSize": 1607624,
+              "fileCount": 39,
+              "sha256": "5fb6c4615057f3be637b01a4de6ddc12317763c9ef04c292d60a620b23f5d91e"
             }
           }
         }
@@ -1580,19 +1580,19 @@
       "unsafe": false,
       "versions": [
         {
-          "release": 4,
-          "version": "4.0",
+          "release": 5,
+          "version": "5.0",
           "minMythosVersion": "0.3.2",
-          "notes": "Release 4: machine-drafted translation.",
+          "notes": "Release 5: machine-drafted translation.",
           "unsafe": false,
           "packages": {
             "any": {
               "format": "zip",
-              "url": "https://github.com/holsat/mythos-releases/releases/download/language-pt-br-r4/language-pt-br-r4.zip",
-              "size": 388069,
-              "installedSize": 1511893,
-              "fileCount": 37,
-              "sha256": "7903cf9e21d6e166dc382517100123f4f72f84b5e36e583cd98177a5112a9265"
+              "url": "https://github.com/holsat/mythos-releases/releases/download/language-pt-br-r5/language-pt-br-r5.zip",
+              "size": 399146,
+              "installedSize": 1550075,
+              "fileCount": 39,
+              "sha256": "3d56877b3d0597aed60ae35ca6cd2e1b03aab7dc5486b5088c39ec75f1cb6998"
             }
           }
         }
