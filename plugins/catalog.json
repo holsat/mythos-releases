@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
-  "sequence": 10,
-  "signedAt": "2026-12-28T18:10:39Z",
+  "sequence": 11,
+  "signedAt": "2026-12-28T18:25:40Z",
   "plugins": [
     {
       "id": "map-pack-middle-ages",
@@ -1602,6 +1602,402 @@
           "file": "language-pt-br-178c109b.webp",
           "size": 28278,
           "sha256": "178c109b96f7f2c2fb9bc53ffdfcc34435cdb07ecdb9e9e4f8d6b9e6ac4ee899"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-arakasha",
+      "kind": "theme",
+      "name": "Blackened Iron: Arakasha",
+      "summary": "Blackened Iron with the white-haired Arakasha looming behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-arakasha-r1/theme-iron-arakasha-r1.zip",
+              "size": 1578588,
+              "installedSize": 1850901,
+              "fileCount": 9,
+              "sha256": "8348ba3328a50aa66c344db6e2963123a00b4a58531310b35db7b52f59834252"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-arakasha-6f04946a.webp",
+          "size": 68300,
+          "sha256": "6f04946a48b374e81dad0b0443964fa0954f5106ef27da9ef1a98cb4acf854bd"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-archmage",
+      "kind": "theme",
+      "name": "Blackened Iron: Archmage",
+      "summary": "Blackened Iron with a sorcerer on a rock spire beneath glowing rune circles behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-archmage-r1/theme-iron-archmage-r1.zip",
+              "size": 2458136,
+              "installedSize": 2729664,
+              "fileCount": 10,
+              "sha256": "91568274926d90efd4868cfcc7de7a0f9613f044a6f9f84d65670f6c7df72719"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-archmage-5842905c.webp",
+          "size": 92344,
+          "sha256": "5842905cdd34934de3733000f4f3c3cbe458c56a75543e2eeea717ec17dda501"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-dragonfall-crimson",
+      "kind": "theme",
+      "name": "Blackened Iron: Dragonfall Crimson",
+      "summary": "Blackened Iron with a crimson-winged dragon over a gothic castle behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-dragonfall-crimson-r1/theme-iron-dragonfall-crimson-r1.zip",
+              "size": 2114784,
+              "installedSize": 2386535,
+              "fileCount": 10,
+              "sha256": "30c35af0d6243120d1b2fe4f0f016245799009837c4e943f43e8f60e8f9b806c"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-dragonfall-crimson-9f8600a9.webp",
+          "size": 73784,
+          "sha256": "9f8600a93bad36da2ac19269735fddda98a2f68703fba84d0a3e6838b7952474"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-dragonfall-vista",
+      "kind": "theme",
+      "name": "Blackened Iron: Dragonfall Vista",
+      "summary": "Blackened Iron with one dragon-and-castle scene running behind all three manuscript panels.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-dragonfall-vista-r1/theme-iron-dragonfall-vista-r1.zip",
+              "size": 1365620,
+              "installedSize": 1637676,
+              "fileCount": 8,
+              "sha256": "2f36e8521e1808c6c7f07169ea2033eb5bfd432d0153055bea25df605eda6c94"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-dragonfall-vista-c9079a78.webp",
+          "size": 57350,
+          "sha256": "c9079a78f75437b15e9d05fc9bec8a5f3701666dd20e7f2befb7081b90c37ede"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-dragonfall",
+      "kind": "theme",
+      "name": "Blackened Iron: Dragonfall",
+      "summary": "Blackened Iron with a dragon wheeling over a gothic castle behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-dragonfall-r1/theme-iron-dragonfall-r1.zip",
+              "size": 2250066,
+              "installedSize": 2521772,
+              "fileCount": 10,
+              "sha256": "a79e905eadef809a8f0812c0c0c2aecce19fcb26f5e99a84a512d922fb7d08ab"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-dragonfall-234a9ce3.webp",
+          "size": 74562,
+          "sha256": "234a9ce393b66cfafa902d3cf07502cd980bbcf3e37730a10ef41235b3a30fd2"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-hellgate-vista",
+      "kind": "theme",
+      "name": "Blackened Iron: Hellgate Vista",
+      "summary": "Blackened Iron with one inferno scene from the gate of hell running behind all three manuscript panels.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-hellgate-vista-r1/theme-iron-hellgate-vista-r1.zip",
+              "size": 1393623,
+              "installedSize": 1665696,
+              "fileCount": 8,
+              "sha256": "fcb8dc324b5a742d21b0702211a996421a897c99dc8f1c5cffacd7ecbd2543f2"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-hellgate-vista-ec92494c.webp",
+          "size": 61802,
+          "sha256": "ec92494c9ba1c2eb42381006b9cd45da1148dc2627157f847ae594a12bacd2fe"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-hellgate",
+      "kind": "theme",
+      "name": "Blackened Iron: Hellgate",
+      "summary": "Blackened Iron with a horned demon and swarming bats rising from the gate of hell behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-hellgate-r1/theme-iron-hellgate-r1.zip",
+              "size": 2259826,
+              "installedSize": 2531539,
+              "fileCount": 10,
+              "sha256": "9b170195cf960c3d204292f8f291ffc40b7c6c046ed58e4787618185dc010ccc"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-hellgate-e0471617.webp",
+          "size": 81360,
+          "sha256": "e0471617b37dcff4cbf1f21a571b13616c8984b512d1e45c2a162705ab939cfb"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-lich",
+      "kind": "theme",
+      "name": "Blackened Iron: Lich King",
+      "summary": "Blackened Iron with a crowned lich on his throne, rising skeletons and grasping hands behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-lich-r1/theme-iron-lich-r1.zip",
+              "size": 2319147,
+              "installedSize": 2590713,
+              "fileCount": 10,
+              "sha256": "8849ca71918fa496022628d055200de9074051a3b84c52af102546f47cbcb2e6"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-lich-f02f00a5.webp",
+          "size": 94696,
+          "sha256": "f02f00a574b3e8cdf6a0342faa2737d9056c0feb67113802ea4bf059f4ad0204"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-seraph",
+      "kind": "theme",
+      "name": "Blackened Iron: Seraph",
+      "summary": "Blackened Iron with an armored angel above a ruined cathedral behind all three manuscript panels.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-seraph-r1/theme-iron-seraph-r1.zip",
+              "size": 1452197,
+              "installedSize": 1724334,
+              "fileCount": 8,
+              "sha256": "8777870f0a34ff42f1b9e657b450b0447ef0a52a8193f1c47409c48ddece90cf"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-seraph-ea2ffa03.webp",
+          "size": 69310,
+          "sha256": "ea2ffa036efb8ca0729f4f522c0f688e7695a48b95d461f7b1016a80760ea14d"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-vista",
+      "kind": "theme",
+      "name": "Blackened Iron: Vista",
+      "summary": "Blackened Iron with one wide battlefield running behind all three manuscript panels.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-vista-r1/theme-iron-vista-r1.zip",
+              "size": 991824,
+              "installedSize": 1264036,
+              "fileCount": 8,
+              "sha256": "ea4b0017a7881dca50fbb5a8b8faab484eaee26b2048ae2960e7520869f3f3c6"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-vista-4d41b6a5.webp",
+          "size": 58136,
+          "sha256": "4d41b6a5837a9a5c3afbd3ee71c8a957719487cf0fd646f8a85195f5f86f05f0"
+        }
+      }
+    },
+    {
+      "id": "theme-iron-warband",
+      "kind": "theme",
+      "name": "Blackened Iron: Warband",
+      "summary": "Blackened Iron with the Arakasha warband rising behind the manuscript.",
+      "tier": "standard",
+      "licence": "Proprietary",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "1.0",
+          "minMythosVersion": "0.3.2",
+          "notes": "Release 1.",
+          "unsafe": false,
+          "packages": {
+            "any": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/theme-iron-warband-r1/theme-iron-warband-r1.zip",
+              "size": 1485892,
+              "installedSize": 1758216,
+              "fileCount": 9,
+              "sha256": "6204e36f06ba319c97bfeb0d66792cf2194865fa4207cd750393ad690cf7ed34"
+            }
+          }
+        }
+      ],
+      "gallery": {
+        "picture": {
+          "file": "theme-iron-warband-6278776a.webp",
+          "size": 67780,
+          "sha256": "6278776a8799f5a7a05255ba64c7ee792b316cc084f77a0c510da41dc4169ffd"
         }
       }
     }
