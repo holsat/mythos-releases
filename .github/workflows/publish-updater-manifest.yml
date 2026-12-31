@@ -11,8 +11,14 @@
 #
 # The gh-pages branch also hosts the Mythos marketing site (index.html,
 # features.html, pricing.html, assets/, etc.). This workflow is
-# deliberately narrow: it stages ONLY updater/latest.json and pushes.
+# deliberately narrow: it stages ONLY the update lists and pushes.
 # It must never touch any other file on gh-pages.
+#
+# Two lists: updater/latest.json names the newest version, and
+# updater/<series>.json (0.4.json for 0.4.0, 0.4.1, …) the last of a series.
+# A fix for an older series changes only its own list, so it never takes the
+# newest version away from everyone. No released Mythos reads the series
+# lists yet; see docs/plan-security-fixes-for-older-versions.md in mythos.
 #
 # Downloaded artifacts are minisign-verified against the public key baked
 # into the binary (plugins.updater.pubkey in tauri.conf.json), so a
@@ -159,16 +165,35 @@ jobs:
 
           # Add gh-pages as a separate worktree so we NEVER modify or
           # stage anything in the marketing-site tree here — the only
-          # thing we ever add is updater/latest.json.
+          # things we ever add are the two update lists.
           git fetch origin gh-pages
           git worktree add /tmp/gh-pages origin/gh-pages -b _publish_ephemeral
           mkdir -p /tmp/gh-pages/updater
-          cp _out/latest.json /tmp/gh-pages/updater/latest.json
+          VERSION='${{ steps.tag.outputs.version }}'
+          SERIES="$(echo "$VERSION" | cut -d. -f1-2)"
+          cp _out/latest.json "/tmp/gh-pages/updater/$SERIES.json"
+          # "yes" when latest.json names no newer version than this one. A list
+          # that cannot be read stops the job: better no change than a wrong one.
+          NEWEST="$(python3 - "$VERSION" /tmp/gh-pages/updater/latest.json <<'PY'
+          import json, os, sys
+          def order(version):
+              numbers, _, early = version.partition('-')
+              return [int(n) for n in numbers.split('.')], not early, early
+          version, path = sys.argv[1:]
+          now = json.load(open(path))['version'] if os.path.exists(path) else None
+          print('yes' if now is None or order(version) >= order(now) else 'no')
+          PY
+          )"
+          if [ "$NEWEST" = yes ]; then
+            cp _out/latest.json /tmp/gh-pages/updater/latest.json
+          else
+            echo "latest.json names a newer version; only $SERIES.json changes."
+          fi
 
           cd /tmp/gh-pages
           # Explicit path — never `git add -A`, so a stray file in the
           # workdir can't sneak in.
-          git add updater/latest.json
+          git add updater/latest.json "updater/$SERIES.json"
           if git diff --cached --quiet; then
             echo 'No manifest change; skipping push.'
             exit 0
