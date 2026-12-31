@@ -1,7 +1,7 @@
 {
   "catalogVersion": 1,
-  "sequence": 11,
-  "signedAt": "2026-12-28T18:25:40Z",
+  "sequence": 12,
+  "signedAt": "2026-12-31T03:59:31Z",
   "plugins": [
     {
       "id": "map-pack-middle-ages",
@@ -1634,6 +1634,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-arakasha-6f04946a.webp",
           "size": 68300,
@@ -1670,6 +1674,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-archmage-5842905c.webp",
           "size": 92344,
@@ -1706,6 +1714,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-dragonfall-crimson-9f8600a9.webp",
           "size": 73784,
@@ -1742,6 +1754,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-dragonfall-vista-c9079a78.webp",
           "size": 57350,
@@ -1778,6 +1794,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-dragonfall-234a9ce3.webp",
           "size": 74562,
@@ -1814,6 +1834,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-hellgate-vista-ec92494c.webp",
           "size": 61802,
@@ -1850,6 +1874,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-hellgate-e0471617.webp",
           "size": 81360,
@@ -1886,6 +1914,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-lich-f02f00a5.webp",
           "size": 94696,
@@ -1922,6 +1954,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-seraph-ea2ffa03.webp",
           "size": 69310,
@@ -1958,6 +1994,10 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-vista-4d41b6a5.webp",
           "size": 58136,
@@ -1994,12 +2034,95 @@
         }
       ],
       "gallery": {
+        "price": {
+          "amount": 399,
+          "currency": "USD"
+        },
         "picture": {
           "file": "theme-iron-warband-6278776a.webp",
           "size": 67780,
           "sha256": "6278776a8799f5a7a05255ba64c7ee792b316cc084f77a0c510da41dc4169ffd"
         }
       }
+    },
+    {
+      "id": "pandoc",
+      "kind": "tool",
+      "name": "Pandoc",
+      "summary": "Adds file formats to Mythos. Import OpenDocument, RTF, EPUB, HTML, PowerPoint, Excel and more, and export to OpenDocument, RTF, HTML, LaTeX and others.",
+      "tier": "standard",
+      "licence": "GPL-2.0-or-later",
+      "licenceUrl": "https://github.com/jgm/pandoc/blob/main/COPYRIGHT",
+      "requires": [],
+      "unsafe": false,
+      "versions": [
+        {
+          "release": 1,
+          "version": "3.9.0.2",
+          "minMythosVersion": "0.3.2",
+          "notes": "Pandoc 3.9.0.2.",
+          "unsafe": false,
+          "packages": {
+            "darwin-aarch64": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/pandoc-r1/pandoc-r1-darwin-aarch64.zip",
+              "size": 37557967,
+              "installedSize": 187755193,
+              "fileCount": 3,
+              "sha256": "4d61b784c364588e90b720d1de40875d8077d14fc55a36eea99dc42864fa994b",
+              "programs": [
+                {
+                  "path": "pandoc",
+                  "sha256": "901a9d2b3d1484e008cbce7a11739e8c9c22161c4a4222589ed2c53c96b8a55e"
+                }
+              ]
+            },
+            "windows-x86_64": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/pandoc-r1/pandoc-r1-windows-x86_64.zip",
+              "size": 41684778,
+              "installedSize": 231083521,
+              "fileCount": 3,
+              "sha256": "3c0cfaf7a69264a4e860ffe1ddf204755265dc258324f47c20c40193e8eaee00",
+              "programs": [
+                {
+                  "path": "pandoc.exe",
+                  "sha256": "e83f8354c0f507222b5684797b9c5ae766f03889785995d14aac27816ec456ba"
+                }
+              ]
+            },
+            "linux-x86_64": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/pandoc-r1/pandoc-r1-linux-x86_64.zip",
+              "size": 35210695,
+              "installedSize": 161645609,
+              "fileCount": 3,
+              "sha256": "7fac6b671c64fefb037da38bc61db2ce2337e375d8cee1be2396a4363eef8292",
+              "programs": [
+                {
+                  "path": "pandoc",
+                  "sha256": "7d124235998ecd3cdd9a463b1e5f6691a178b6461824c29a36170a0882f05597"
+                }
+              ]
+            },
+            "linux-aarch64": {
+              "format": "zip",
+              "url": "https://github.com/holsat/mythos-releases/releases/download/pandoc-r1/pandoc-r1-linux-aarch64.zip",
+              "size": 37735178,
+              "installedSize": 173168345,
+              "fileCount": 3,
+              "sha256": "36fdd0795e41c549e18a2d7dc89a3e82648b7c7b370dc0e24e03bfe4a795aa73",
+              "programs": [
+                {
+                  "path": "pandoc",
+                  "sha256": "2f954d58869872a436a8759192791a5d3325b4a8d56b73ab57a187ac66505e4f"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "gallery": {}
     }
   ]
 }
